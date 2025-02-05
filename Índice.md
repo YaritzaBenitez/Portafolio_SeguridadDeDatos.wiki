@@ -1,0 +1,3 @@
+- [Parcial 1](https://github.com/usuario/repositorio/wiki/Parcial-1)
+- [Parcial 2](https://github.com/usuario/repositorio/wiki/Parcial-2)
+- [Parcial 3](https://github.com/usuario/repositorio/wiki/Parcial-3)

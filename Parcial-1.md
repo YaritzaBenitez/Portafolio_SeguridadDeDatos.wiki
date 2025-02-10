@@ -1,6 +1,4 @@
-# Parcial 1
-
-## Clase 1: 13 01 2025
+# Clase 1: 13 01 2025
 
 ### Porcentaje de Evaluación:
 * Proyecto 40%
@@ -20,7 +18,7 @@
 
 ***
 
-## Clase 3: 20 01 2025
+# Clase 3: 20 01 2025
 
 Seguridad de secretos se refiere a evitar que el programador coloque directamente en el codigo las contraseñas para mayor segurdad, por ejemplo, al utilizar una bd y crear la conexión como se debe de realizar el codigo para que no se tengan que poner las credenciales directamente en el codigo.
 
@@ -37,7 +35,7 @@ revisar los cursos de AWS gratuitos con el correo de la uni
 
 ***
 
-### Clase 04: 22 01 2025
+# Clase 04: 22 01 2025
 
 Equipo rojo: Es quien busca las vulnerbilidades y ataca el sistema Equipo azul: era el equipo que tenia que preveenir y proteger el sistema
 
@@ -57,7 +55,7 @@ TAREA: hacer este d nmap
 
 ***
 
-## Clase 05: 27 01 2025
+# Clase 05: 27 01 2025
 
 ### Pizza as a Service 2.0
 
@@ -67,7 +65,7 @@ Parte del por que uber se considera "ilegal" es por que tienen su base de datos 
 
 ***
 
-## Clase 06: 05 02 2025
+# Clase 06: 05 02 2025
 
 La seguridad en la nube se divide entre la responsabilidad del usuario y del proveedor.
 

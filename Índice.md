@@ -1,3 +1,0 @@
-- [Parcial 1](https://github.com/YaritzaBenitez/Portafolio_SeguridadDeDatos/wiki/Parcial-1)
-- [Parcial 2](https://github.com/YaritzaBenitez/Portafolio_SeguridadDeDatos/wiki/Parcial-2)
-- [Parcial 3](https://github.com/YaritzaBenitez/Portafolio_SeguridadDeDatos/wiki/Parcial-3)

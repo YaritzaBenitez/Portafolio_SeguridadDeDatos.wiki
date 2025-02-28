@@ -1,4 +1,6 @@
-## Clase : 24/02/2025
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 12: 13 01 2025
 
 Depth Security 
 
@@ -34,4 +36,33 @@ HIPAA USA
 SOP USA
 
 PCIDSS: Es como un estandar de proteccion de los datos de las tarjetas de credito 
+
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 13: 26 02 2025
+
+Se trabajo de forma independiente en el salón
+
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 14: 03 03 2025
+
+Fue día festivo por lo que no hubo clases.
+
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 15: 05 03 2025
+
+.
+.
+.
+.
+
+
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 16: 10 03 2025
+
+No pude ir a clase ya que por indicación de los juzgados familiares me tuve que presentar para unas pruebas psicologicas.
+
  

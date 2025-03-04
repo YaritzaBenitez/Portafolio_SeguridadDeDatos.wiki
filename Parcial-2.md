@@ -2,38 +2,83 @@
 
 ## ❀ Clase 12: 13 01 2025
 
-Depth Security 
+La seguridad en profundidad es una estrategia de ciberseguridad que emplea múltiples capas de defensa para proteger datos y sistemas ante ataques. Su objetivo es evitar que un solo fallo de seguridad comprometa toda la infraestructura.
 
-Security in depth
+ ### Seguridad de Datos
+Los datos deben protegerse en diferentes estados:
+1. **En proceso**: Cuando los datos están en uso en memoria.
+2. **En reposo**: Cuando los datos están almacenados en un dispositivo.
+3. **En tránsito**: Cuando los datos se mueven de un punto a otro dentro de una red.
 
- Data Security 
+ ### Almacenamiento Seguro de Datos
+Los datos en reposo pueden almacenarse en:
+- Bases de Datos (BD).
+- Discos duros locales.
+- Servidores en la Nube.
+- Instalaciones físicas empresariales.
 
-En proceso 
+Para proteger estos datos se utilizan técnicas de encriptación:
+- **Cifrado**: Conversión de datos en un formato ilegible sin una clave de descifrado.
+- **Codificación**: Transformación de datos sin un propósito de seguridad (por ejemplo, Base64).
+- **Hashing**: Proceso irreversible que convierte los datos en una longitud fija (Ejemplo: MD5, SHA-256, SHA-512).
+  - SHA-256 es actualmente el mínimo recomendado para evitar vulnerabilidades.
 
-En reposo
+La información personal identificable (PII) incluye:
+- Datos biométricos.
+- Nombre completo.
+- CURP.
+- NSS.
+- INE.
+- Información de tarjetas de crédito.
 
-En Transito.
+### Regulaciones de Protección de Datos
+- GDPR (General Data Protection Regulation - UE): Normativa de la Unión Europea sobre privacidad y seguridad de datos.
+- HIPAA (Health Insurance Portability and Accountability Act - EE.UU.): Protección de información médica.
+- SOP (Standard Operating Procedures - EE.UU.): Procedimientos estándar de seguridad de datos.
+- PCI DSS (Payment Card Industry Data Security Standard): Estándar para la protección de datos de tarjetas de crédito.
 
-Almacenados en:
+### Seguridad en Tránsito
+Para proteger los datos en tránsito se recomienda:
+- Cifrado de extremo a extremo (End-to-End Encryption).
+- Protocolos de seguridad para la transferencia de datos:
+  - SSL/TLS: Protocolo de cifrado para conexiones seguras en la web.
+    - TLS 1.2 es la versión más segura actualmente recomendada.
+  - Otros protocolos:
+    - SMTPS: Seguridad en correos electrónicos.
+    - LDAPS: Seguridad en autenticaciones de directorios.
+    - DNSSEC: Protección contra ataques DNS.
 
-* BD.
-* Discoduro.
-* Nube.
-*On premise 
+Es fundamental asegurarse de que siempre se utilice la versión más segura de cada protocolo para evitar vulnerabilidades.
 
-Encriptados:
-* Cifrado.
-* Encoding.
-* Hashing este es irreversible y tiene una longitud fija.
-     + MDS
-     + SHA 512 o 256, lo minimo que hoy es día se podria usar es 256 ya que todo por debajo de ello seria muy facil de vulnerar con las herramientas disponibles.
+ Ataques Comunes y Prevención
 
-PII: Credit Card Information son aquellos datos que identifiquen a la persona como los biometricos, nombre, curp, nss e ine.
-Al menos en mexico la ley de proteccion de datos nos pide proteger al menos estos datos.
+Man-in-the-Middle (MITM)
+Un ataque MITM ocurre cuando un atacante intercepta y manipula la comunicación entre dos partes sin que estas lo sepan. Proceso:
 
-GDPR es como la ley de europa
-HIPAA USA
-SOP USA
+1. Engaña a los extremos de la comunicación haciéndose pasar por el otro.
+2. Recibe la información transmitida.
+3. La descifra, la almacena y la vuelve a cifrar antes de enviarla al destino final.
+
+Prevención de MITM
+- Usar cifrado seguro (TLS 1.2 o superior).
+- Implementar autenticación mutua.
+- Utilizar redes seguras y VPN.
+Ataques a Servidores y Protección
+Cuando un atacante accede a un servidor, suele pivotear (moverse lateralmente) para obtener control total del sistema. Algunas formas de proteger los servidores incluyen:
+- Uso de conexiones seguras:
+  - SSH: `ssh user@host -c` para conexión cifrada.
+- Cambio de credenciales predeterminadas.
+- Uso de firewalls y segmentación de redes.
+- Análisis forense post-ataque**: Se ejecuta el ataque en un entorno controlado para estudiar el comportamiento del intruso y mejorar medidas de seguridad.
+
+## Mejores Prácticas en Seguridad de Datos
+1. Usar protocolos seguros con estándares fuertes.
+2. Renovar certificados de seguridad:
+   - Los certificados SSL/TLS tienen una duración típica de 1 año y deben renovarse antes de su vencimiento.
+   - Evita que los navegadores marquen el sitio como inseguro.
+3. Proteger los datos en proceso:
+   - Shredding: Eliminación segura de datos.
+   - Zeroing: Sobrescritura de información para evitar recuperación.
 
 PCIDSS: Es como un estandar de proteccion de los datos de las tarjetas de credito 
 

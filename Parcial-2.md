@@ -12,7 +12,7 @@ Los datos deben protegerse en diferentes estados:
 
  ### Almacenamiento Seguro de Datos
 Los datos en reposo pueden almacenarse en:
-- Bases de Datos (BD).
+- Bases de Datos.
 - Discos duros locales.
 - Servidores en la Nube.
 - Instalaciones físicas empresariales.
@@ -69,7 +69,7 @@ Cuando un atacante accede a un servidor, suele pivotear (moverse lateralmente) p
   - SSH: `ssh user@host -c` para conexión cifrada.
 - Cambio de credenciales predeterminadas.
 - Uso de firewalls y segmentación de redes.
-- Análisis forense post-ataque**: Se ejecuta el ataque en un entorno controlado para estudiar el comportamiento del intruso y mejorar medidas de seguridad.
+- Análisis forense post-ataque: Se ejecuta el ataque en un entorno controlado para estudiar el comportamiento del intruso y mejorar medidas de seguridad.
 
 ## Mejores Prácticas en Seguridad de Datos
 1. Usar protocolos seguros con estándares fuertes.

@@ -1,6 +1,6 @@
 ![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
 
-## ❀ Clase 12: 13 01 2025
+## ❀ Clase 12: 13 02 2025
 
 La seguridad en profundidad es una estrategia de ciberseguridad que emplea múltiples capas de defensa para proteger datos y sistemas ante ataques. Su objetivo es evitar que un solo fallo de seguridad comprometa toda la infraestructura.
 

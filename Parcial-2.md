@@ -97,12 +97,7 @@ Fue día festivo por lo que no hubo clases.
 ![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
 
 ## ❀ Clase 15: 05 03 2025
-
-.
-.
-.
-.
-
+No pude asistir debido a conferencia.
 
 ![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
 
@@ -110,4 +105,28 @@ Fue día festivo por lo que no hubo clases.
 
 No pude ir a clase ya que por indicación de los juzgados familiares me tuve que presentar para unas pruebas psicologicas.
 
+![](https://i.pinimg.com/originals/4f/4d/e3/4f4de3984c162d25546554e997b1ce6e.png)
+
+## ❀ Clase 17: 12 03 2025
+
+El web client es un software que nos facilita la navegación, usualmente son los sistemas de busqueda (Edge, Mozilla, Chrome, etc)
+
+a nivel de lineas de comandos un web client es (curl, wget, lines, lynk) es un navegador a modo texto, hace lo mas posible para mostrarse como en la pagina web pero con puros caracteres ignorando los comandos de html de diseño
+
+en SSLT TLS las mejores versiones o las aprobadas por seguridad es 1.2 y 1.3.
+
+Un web server es aquel que nos permite montar nuestro servidor y poder utilizar el protocolo HTTP en pocas paabras es el servicio
+
+La aplicacion web es aquel que ve el usuario, es lo que se sirve aqui se guarda la logica 
+
+Errores:
+100 --> problemas de información
+200 --> Esta bien en el web server y web applications por lo que podria ser a nivel usuario
+300 --> redirección, es un error en como esta la redirrecion HTTP -> HTTPS
+400 --> es un problema a nivel de aqplicacion, si no tienes autorizacion para el uso de un recurso o hace falta uno.
+500 --> es un problema en la arquitectura
+
+**3 way Hand Shake** es una secuencia de tres segmentos TCP intercambiados entre un cliente y un servidor para establecer una conexión de extremo a extremo a través de una red IP no confiable. 
+
+Hay una forma de ataque con el 3 vay hand shake que basicamente es hacer demasiados inicios de conversacion hasta tirar el servicio por quedarse sin recursos.
  
